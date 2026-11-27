@@ -1,0 +1,9 @@
+.idea/
+*.iml
+*.vpp.bak
+*.vpp.bak*
+*.vpp.lck
+*.vux
+.DS_Store
+Thumbs.db
+_to_delete/
